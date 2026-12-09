@@ -1,0 +1,17 @@
+<svg width="220" height="48" viewBox="0 0 220 48" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(4,4)">
+    <!-- Engrenagem -->
+    <path fill="#e8590c" d="M20 2.5
+      l2.3 4.1 a16 16 0 0 1 4.3 1.8 l4.4-1.6 2.8 2.8-1.6 4.4
+      a16 16 0 0 1 1.8 4.3 l4.1 2.3v4
+      l-4.1 2.3 a16 16 0 0 1 -1.8 4.3 l1.6 4.4-2.8 2.8-4.4-1.6
+      a16 16 0 0 1 -4.3 1.8 l-2.3 4.1h-4
+      l-2.3-4.1 a16 16 0 0 1 -4.3-1.8 l-4.4 1.6-2.8-2.8 1.6-4.4
+      a16 16 0 0 1 -1.8-4.3 l-4.1-2.3v-4
+      l4.1-2.3 a16 16 0 0 1 1.8-4.3 l-1.6-4.4 2.8-2.8 4.4 1.6
+      a16 16 0 0 1 4.3-1.8 l2.3-4.1z"/>
+    <circle cx="18" cy="20" r="7" fill="#1a1a1a"/>
+  </g>
+  <text x="46" y="20" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">AUTOMOLAS</text>
+  <text x="46" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#e8590c">SANTA HELENA</text>
+</svg>
